@@ -1,0 +1,36 @@
+.header-grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.botones-categorias {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+}
+
+.seccion-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
+}
+
+.tarjeta-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.badge-pendiente {
+  color: #fd7e14 !important;
+}
+
+dialog#loginModal {
+  border: 0;
+  max-width: 400px;
+  width: 100%;
+}
+
+dialog#loginModal::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+}

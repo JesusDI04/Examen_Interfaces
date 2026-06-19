@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://unpkg.com" />
+  </head>
+  <body>
+    <div class="container d-grid gap-3">
+      <header class="d-grid py-3 header-grid">
+        <div><span>Listado de tareas</span></div>
+        <div class="text-end">
+          <a href="/" class="text-secondary text-decoration-none me-3"
+            >Inicio</a
+          >
+          <a
+            href="#"
+            id="btnOpenLogin"
+            class="text-secondary text-decoration-none"
+            >Login</a
+          >
+          <a
+            href="#"
+            id="btnNuevaTarea"
+            class="text-secondary text-decoration-none me-3 d-none"
+            >+ Nueva tarea</a
+          >
+          <a
+            href="#"
+            id="btnCerrarSesion"
+            class="text-secondary text-decoration-none d-none"
+            >Cerrar sesión</a
+          >
+        </div>
+      </header>
+
+      <div class="d-grid"><span>Categorías</span></div>
+
+      <div class="d-grid gap-1 botones-categorias">
+        <a
+          href="/categoria/Estudios"
+          class="btn btn-sm btn-secondary rounded-pill"
+          >Estudios</a
+        >
+        <a
+          href="/categoria/Personal"
+          class="btn btn-sm btn-secondary rounded-pill"
+          >Personal</a
+        >
+        <a href="/categoria/Salud" class="btn btn-sm btn-secondary rounded-pill"
+          >Salud</a
+        >
+        <a
+          href="/categoria/Trabajo"
+          class="btn btn-sm btn-secondary rounded-pill"
+          >Trabajo</a
+        >
+      </div>
+
+      <div class="d-grid gap-3">
+        <div class="text-success mt-2">
+          <span class="fw-bold">Para hoy y próximas</span>
+          <hr class="border-success border-2 opacity-100 my-1" />
+        </div>
+
+        <div class="d-grid gap-3 seccion-tarjetas">
+          <div class="card p-3 d-grid gap-1">
+            <div class="d-grid tarjeta-header">
+              <a href="/tarea/1" class="text-decoration-none text-dark"
+                ><span>Entregar práctica DIW</span></a
+              >
+              <span
+                class="badge text-warning bg-warning-subtle border border-warning rounded-pill badge-pendiente"
+                >PENDIENTE</span
+              >
+            </div>
+            <span class="text-muted small text-uppercase">ESTUDIOS</span>
+            <span class="text-muted small">2026-06-12</span>
+            <span class="text-muted small mb-2"
+              >Entrega final de la asignatura Diseño e implementación Web,
+              incluye memoria y código fuente.</span
+            >
+            <div class="text-end">
+              <button
+                class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+
+          <div class="card p-3 d-grid gap-1">
+            <div class="d-grid tarjeta-header">
+              <a href="/tarea/2" class="text-decoration-none text-dark"
+                ><span>Estudiar para el examen</span></a
+              >
+              <span
+                class="badge text-primary bg-info-subtle border border-primary-subtle rounded-pill"
+                >EN CURSO</span
+              >
+            </div>
+            <span class="text-muted small text-uppercase">Estudios</span>
+            <span class="text-muted small">2026-06-12</span>
+            <span class="text-muted small mb-2"
+              >Repasar los temas 5, 6 y 7 para el examen parcial del
+              viernes.</span
+            >
+            <div class="text-end">
+              <button
+                class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+
+          <div class="card p-3 d-grid gap-1">
+            <div class="d-grid tarjeta-header">
+              <a href="/tarea/3" class="text-decoration-none text-dark"
+                ><span>Preparar informe trimestral</span></a
+              >
+              <span
+                class="badge text-warning bg-warning-subtle border border-warning rounded-pill badge-pendiente"
+                >PENDIENTE</span
+              >
+            </div>
+            <span class="text-muted small text-uppercase">Trabajo</span>
+            <span class="text-muted small">2026-06-15</span>
+            <span class="text-muted small mb-2"
+              >Recopilar datos del último trimestre y redactar el informe para
+              dirección</span
+            >
+            <div class="text-end">
+              <button
+                class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-grid gap-3 mt-3">
+        <div class="text-danger">
+          <span class="fw-bold">Vencidas</span>
+          <hr class="border-danger border-2 opacity-100 my-1" />
+        </div>
+
+        <div class="d-grid gap-3 seccion-tarjetas">
+          <div class="card p-3 d-grid gap-1">
+            <div class="d-grid tarjeta-header">
+              <a href="/tarea/4" class="text-decoration-none text-dark"
+                ><span>Proyecto final</span></a
+              >
+              <span
+                class="badge text-success bg-success-subtle border border-success rounded-pill"
+                >COMPLETADA
+              </span>
+              >
+            </div>
+            <span class="text-muted small">ESTUDIOS</span>
+            <span class="text-muted small">2026-06-10</span>
+            <span class="text-muted small mb-2"
+              >Reunión online para revisar el progreso del trabajo final.</span
+            >
+            <div class="text-end">
+              <button
+                class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+
+          <div class="card p-3 d-grid gap-1">
+            <div class="d-grid tarjeta-header">
+              <a href="/tarea/5" class="text-decoration-none text-dark"
+                ><span>Cuestionario</span></a
+              >
+              <span
+                class="badge text-success bg-success-subtle border border-success rounded-pill"
+                >completada</span
+              >
+            </div>
+            <span class="text-muted small">Personal</span>
+            <span class="text-muted small">ESTUDIOS</span>
+            <span class="text-muted small">2026-06-08</span>
+            <span class="text-muted small mb-2"
+              >Reunión online para revisar el progreso del trabajo final.</span
+            >
+            <div class="text-end">
+              <button
+                class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none"
+              >
+                Eliminar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="d-grid text-center text-secondary mt-5">
+        <hr class="border-secondary opacity-25 my-2" />
+        <span>Ejercicio recuperación DIW - 2026 - Nombre del alumno</span>
+      </footer>
+    </div>
+
+    <dialog id="loginModal" class="p-4 rounded-4 shadow">
+      <div class="text-center mb-3">
+        <h2 class="h4 fw-bold mb-0">Iniciar sesión</h2>
+      </div>
+      <form>
+        <div class="mb-3">
+          <label for="inputEmail" class="form-label text-muted small"
+            >Email</label
+          >
+          <input
+            type="email"
+            class="form-control bg-light border-0 py-2"
+            id="inputEmail"
+            placeholder="Introduce tu email"
+          />
+        </div>
+        <div class="mb-4">
+          <label for="inputPassword" class="form-label text-muted small"
+            >Contraseña</label
+          >
+          <input
+            type="password"
+            class="form-control bg-light border-0 py-2"
+            id="inputPassword"
+            placeholder="Introduce tu contraseña"
+          />
+        </div>
+        <div class="d-grid gap-2">
+          <button
+            type="submit"
+            class="btn btn-primary py-2 rounded-3 fw-semibold"
+          >
+            Entrar
+          </button>
+          <button
+            type="button"
+            id="btnCloseLogin"
+            class="btn btn-link text-secondary text-decoration-none py-2"
+          >
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="https://unpkg.com"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

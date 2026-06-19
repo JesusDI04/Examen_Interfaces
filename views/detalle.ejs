@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://unpkg.com" />
+  </head>
+
+  <body>
+    <div class="container d-grid gap-3">
+      <header class="d-grid py-3 header-grid">
+        <div><span>Listado de tareas</span></div>
+        <div class="text-end">
+          <a href="/" class="text-secondary text-decoration-none me-3"
+            >Inicio</a
+          >
+          <a
+            href="#"
+            id="btnOpenLogin"
+            class="text-secondary text-decoration-none"
+            >Login</a
+          >
+          <a
+            href="#"
+            id="btnNuevaTarea"
+            class="text-secondary text-decoration-none me-3 d-none"
+            >+ Nueva tarea</a
+          >
+          <a
+            href="#"
+            id="btnCerrarSesion"
+            class="text-secondary text-decoration-none d-none"
+            >Cerrar sesión</a
+          >
+        </div>
+      </header>
+
+      <div class="d-grid gap-3 mt-3">
+        <div class="card p-4 shadow-sm">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h1 class="h3 mb-0">Detalle de la Tarea #<%= id %></h1>
+            <span
+              class="badge text-warning bg-warning-subtle border border-warning rounded-pill px-3 py-2"
+              >PENDIENTE</span
+            >
+          </div>
+          <h2 class="h5 text-muted text-uppercase mb-2">Estudios</h2>
+          <p class="text-secondary small mb-4">Fecha límite: 2026-06-12</p>
+          <p class="mb-4">
+            Esta es la vista de detalle completa donde se renderiza la
+            información detallada de la actividad seleccionada utilizando el
+            motor de vistas de EJS.
+          </p>
+
+          <div>
+            <a href="/" class="btn btn-sm btn-secondary px-3"
+              >Volver al listado</a
+            >
+            <button
+              class="btn btn-sm btn-outline-danger px-3 btn-eliminar d-none ms-2"
+            >
+              Eliminar Tarea
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="d-grid text-center text-secondary mt-5">
+        <hr class="border-secondary opacity-25 my-2" />
+        <span>Ejercicio</span>
+      </footer>
+    </div>
+
+    <dialog id="loginModal" class="p-4 rounded-4 shadow">
+      <div class="text-center mb-3">
+        <h2 class="h4 fw-bold mb-0">Iniciar sesión</h2>
+      </div>
+      <form>
+        <div class="mb-3">
+          <label for="inputEmail" class="form-label text-muted small"
+            >Email</label
+          >
+          <input
+            type="email"
+            class="form-control bg-light border-0 py-2"
+            id="inputEmail"
+            placeholder="Introduce tu email"
+          />
+        </div>
+        <div class="mb-4">
+          <label for="inputPassword" class="form-label text-muted small"
+            >Contraseña</label
+          >
+          <input
+            type="password"
+            class="form-control bg-light border-0 py-2"
+            id="inputPassword"
+            placeholder="Introduce tu contraseña"
+          />
+        </div>
+        <div class="d-grid gap-2">
+          <button
+            type="submit"
+            class="btn btn-primary py-2 rounded-3 fw-semibold"
+          >
+            Entrar
+          </button>
+          <button
+            type="button"
+            id="btnCloseLogin"
+            class="btn btn-link text-secondary text-decoration-none py-2"
+          >
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="https://unpkg.com"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
